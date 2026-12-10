@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.log
+/config/database.local.php
+.env
+.env.*
+!/config/database.local.example.php
+/test-koneksi.php
+/config/*.local.php

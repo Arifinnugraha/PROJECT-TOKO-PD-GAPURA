@@ -1,11 +1,10 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<phpunit
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/11.5/phpunit.xsd"
-    bootstrap="tests/bootstrap.php"
-    cacheDirectory=".phpunit.cache"
-    colors="true"
->
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/11.5/phpunit.xsd"
+         bootstrap="tests/bootstrap.php"
+         cacheDirectory=".phpunit.cache"
+         colors="true">
+
     <testsuites>
         <testsuite name="PD GAPURA Unit Tests">
             <directory suffix="Test.php">tests/Unit</directory>
@@ -14,7 +13,12 @@
 
     <source>
         <include>
-            <file>app/helpers.php</file>
+            <file>app/modules/inventory.php</file>
+            <file>app/modules/sales.php</file>
+            <file>app/modules/receipts.php</file>
+            <file>app/modules/payments.php</file>
+            <file>app/modules/reports.php</file>
         </include>
     </source>
+
 </phpunit>

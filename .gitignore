@@ -7,3 +7,15 @@ Thumbs.db
 !/config/database.local.example.php
 /test-koneksi.php
 /config/*.local.php
+
+# Composer dependencies
+/vendor/
+
+# PHPUnit cache
+/.phpunit.cache/
+
+# Code coverage output
+/coverage/
+
+# Local PHPUnit PHAR fallback
+/phpunit.phar
